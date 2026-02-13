@@ -1,0 +1,1084 @@
+🏁 AUSTRALIAN GP 2025 – PREDICTED FINISHING ORDER (v1 FINAL)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPercentile  FinalScore
+0               1    NOR          McLaren          1             0.214286    0.171429
+1               2    HAM          Ferrari          8             0.071429    0.221429
+2               3    PIA          McLaren          2             0.285714    0.242857
+3               4    LEC          Ferrari          7             0.142857    0.250000
+4               5    RUS         Mercedes          4             0.357143    0.335714
+5               6    VER  Red Bull Racing          3             0.500000    0.414286
+6               7    ALO     Aston Martin         11             0.428571    0.535714
+7               8    TSU               RB          5             0.642857    0.557143
+8               9    STR     Aston Martin         12             0.571429    0.657143
+9              10    SAI         Williams         10             0.785714    0.764286
+10             11    HUL      Kick Sauber         13             0.714286    0.778571
+11             12    ALB         Williams          6             1.000000    0.828571
+12             13    GAS           Alpine          9             0.928571    0.842857
+13             14    OCO     Haas F1 Team         14             0.857143    0.900000
+
+
+ACTUAL RESULT OF AUS GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	4	Lando Norris	McLaren	57	1:42:06.304	25
+2	1	Max Verstappen	Red Bull Racing	57	+0.895s	18
+3	63	George Russell	Mercedes	57	+8.481s	15
+4	12	Kimi Antonelli	Mercedes	57	+10.135s	12
+5	23	Alexander Albon	Williams	57	+12.773s	10
+6	18	Lance Stroll	Aston Martin	57	+17.413s	8
+7	27	Nico Hulkenberg	Kick Sauber	57	+18.423s	6
+8	16	Charles Leclerc	Ferrari	57	+19.826s	4
+9	81	Oscar Piastri	McLaren	57	+20.448s	2
+10	44	Lewis Hamilton	Ferrari	57	+22.473s	1
+11	10	Pierre Gasly	Alpine	57	+26.502s	0
+12	22	Yuki Tsunoda	Racing Bulls	57	+29.884s	0
+13	31	Esteban Ocon	Haas F1 Team	57	+33.161s	0
+14	87	Oliver Bearman	Haas F1 Team	57	+40.351s	0
+NC	30	Liam Lawson	Red Bull Racing	46	DNF	0
+NC	5	Gabriel Bortoleto	Kick Sauber	45	DNF	0
+NC	14	Fernando Alonso	Aston Martin	32	DNF	0
+NC	55	Carlos Sainz	Williams	0	DNF	0
+NC	7	Jack Doohan	Alpine	0	DNF	0
+NC	6	Isack Hadjar	Racing Bulls	0	DNS	0
+
+***************************************************************************************************************************************
+🏁 CHINESE GP 2025 – PREDICTED FINISHING ORDER (v1 FROZEN)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPercentile  FinalScore
+0               1    VER  Red Bull Racing          4             0.071429    0.135714
+1               2    NOR          McLaren          3             0.142857    0.164286
+2               3    RUS         Mercedes          2             0.357143    0.292857
+3               4    LEC          Ferrari          6             0.285714    0.328571
+4               5    ALO     Aston Martin         11             0.214286    0.385714
+5               6    HAM          Ferrari          5             0.428571    0.407143
+6               7    PIA          McLaren          1             0.714286    0.521429
+7               8    STR     Aston Martin         12             0.500000    0.607143
+8               9    HUL      Kick Sauber         10             0.642857    0.664286
+9              10    TSU               RB          7             0.785714    0.700000
+10             11    GAS           Alpine         14             0.571429    0.700000
+11             12    OCO     Haas F1 Team          9             0.857143    0.792857
+12             13    ALB         Williams          8             0.928571    0.821429
+13             14    SAI         Williams         13             1.000000    0.978571
+
+ACTUAL RESULT OF CHINA GP 
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	81	Oscar Piastri	McLaren	56	1:30:55.026	25
+2	4	Lando Norris	McLaren	56	+9.748s	18
+3	63	George Russell	Mercedes	56	+11.097s	15
+4	1	Max Verstappen	Red Bull Racing	56	+16.656s	12
+5	31	Esteban Ocon	Haas F1 Team	56	+49.969s	10
+6	12	Kimi Antonelli	Mercedes	56	+53.748s	8
+7	23	Alexander Albon	Williams	56	+56.321s	6
+8	87	Oliver Bearman	Haas F1 Team	56	+61.303s	4
+9	18	Lance Stroll	Aston Martin	56	+70.204s	2
+10	55	Carlos Sainz	Williams	56	+76.387s	1
+11	6	Isack Hadjar	Racing Bulls	56	+78.875s	0
+12	30	Liam Lawson	Red Bull Racing	56	+81.147s	0
+13	7	Jack Doohan	Alpine	56	+88.401s	0
+14	5	Gabriel Bortoleto	Kick Sauber	55	+1 lap	0
+15	27	Nico Hulkenberg	Kick Sauber	55	+1 lap	0
+16	22	Yuki Tsunoda	Racing Bulls	55	+1 lap	0
+NC	14	Fernando Alonso	Aston Martin	4	DNF	0
+DQ	16	Charles Leclerc	Ferrari		DSQ	0
+DQ	44	Lewis Hamilton	Ferrari		DSQ	0
+DQ	10	Pierre Gasly	Alpine		DSQ	0
+
+Note - Doohan received a 10-second time penalty for forcing another driver off track. Leclerc, Gasly and Hamilton disqualified for technical infringements
+
+******************************************************************************************************************************************
+
+🏁 JAPANESE GP 2025 – PREDICTED FINISHING ORDER (v1.5 FINAL)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  PosChangePct  FinalScore
+0               1    VER  Red Bull Racing          1      0.076923      0.384615    0.106319
+1               2    NOR          McLaren          2      0.307692      0.076923    0.243407
+2               3    HAM          Ferrari          6      0.230769      0.076923    0.264835
+3               4    TSU  Red Bull Racing         11      0.153846      0.384615    0.334890
+4               5    LEC          Ferrari          4      0.384615      0.884615    0.409890
+5               6    PIA          McLaren          3      0.615385      0.076923    0.461264
+6               7    RUS         Mercedes          5      0.461538      0.769231    0.466209
+7               8    ALO     Aston Martin         10      0.538462      0.230769    0.551648
+8               9    SAI         Williams          9      0.692308      0.615385    0.672253
+9              10    OCO     Haas F1 Team         13      0.769231      0.384615    0.770604
+10             11    GAS           Alpine          8      1.000000      0.615385    0.854396
+11             12    HUL      Kick Sauber         12      0.923077      0.615385    0.875824
+12             13    STR     Aston Martin         14      0.846154      0.884615    0.888462
+
+ACTUAL RESULT OF JAPANESE GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	53	1:22:06.983	25
+2	4	Lando Norris	McLaren	53	+1.423s	18
+3	81	Oscar Piastri	McLaren	53	+2.129s	15
+4	16	Charles Leclerc	Ferrari	53	+16.097s	12
+5	63	George Russell	Mercedes	53	+17.362s	10
+6	12	Kimi Antonelli	Mercedes	53	+18.671s	8
+7	44	Lewis Hamilton	Ferrari	53	+29.182s	6
+8	6	Isack Hadjar	Racing Bulls	53	+37.134s	4
+9	23	Alexander Albon	Williams	53	+40.367s	2
+10	87	Oliver Bearman	Haas F1 Team	53	+54.529s	1
+11	14	Fernando Alonso	Aston Martin	53	+57.333s	0
+12	22	Yuki Tsunoda	Red Bull Racing	53	+58.401s	0
+13	10	Pierre Gasly	Alpine	53	+62.122s	0
+14	55	Carlos Sainz	Williams	53	+74.129s	0
+15	7	Jack Doohan	Alpine	53	+81.314s	0
+16	27	Nico Hulkenberg	Kick Sauber	53	+81.957s	0
+17	30	Liam Lawson	Racing Bulls	53	+82.734s	0
+18	31	Esteban Ocon	Haas F1 Team	53	+83.438s	0
+19	5	Gabriel Bortoleto	Kick Sauber	53	+83.897s	0
+20	18	Lance Stroll	Aston Martin	52	+1 lap	0
+
+
+
+******************************************************************************************************************************************
+
+
+🏁 BAHRAIN GP 2025 – PREDICTED FINISHING ORDER (v1.5 FROZEN)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  PosChangePct  FinalScore
+0               1    VER  Red Bull Racing          6      0.071429      0.464286    0.200000
+1               2    LEC          Ferrari          2      0.285714      0.285714    0.250000
+2               3    TSU  Red Bull Racing          9      0.142857      0.107143    0.264286
+3               4    RUS         Mercedes          3      0.357143      0.285714    0.314286
+4               5    HAM          Ferrari          8      0.214286      0.821429    0.364286
+5               6    PIA          McLaren          1      0.500000      0.464286    0.389286
+6               7    NOR          McLaren          5      0.428571      0.607143    0.428571
+7               8    ALO     Aston Martin         10      0.571429      0.107143    0.560714
+8               9    SAI         Williams          7      0.642857      0.607143    0.603571
+9              10    GAS           Alpine          4      0.714286      0.821429    0.617857
+10             11    HUL      Kick Sauber         13      0.785714      0.000000    0.742857
+11             12    ALB         Williams         12      0.928571      0.285714    0.846429
+12             13    STR     Aston Martin         14      0.857143      0.821429    0.889286
+13             14    OCO     Haas F1 Team         11      1.000000      0.821429    0.928571
+
+ACTUAL RESULT OF BAHRAIN GP
+
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	81	Oscar Piastri	McLaren	57	1:35:39.435	25
+2	63	George Russell	Mercedes	57	+15.499s	18
+3	4	Lando Norris	McLaren	57	+16.273s	15
+4	16	Charles Leclerc	Ferrari	57	+19.679s	12
+5	44	Lewis Hamilton	Ferrari	57	+27.993s	10
+6	1	Max Verstappen	Red Bull Racing	57	+34.395s	8
+7	10	Pierre Gasly	Alpine	57	+36.002s	6
+8	31	Esteban Ocon	Haas F1 Team	57	+44.244s	4
+9	22	Yuki Tsunoda	Red Bull Racing	57	+45.061s	2
+10	87	Oliver Bearman	Haas F1 Team	57	+47.594s	1
+11	12	Kimi Antonelli	Mercedes	57	+48.016s	0
+12	23	Alexander Albon	Williams	57	+48.839s	0
+13	6	Isack Hadjar	Racing Bulls	57	+56.314s	0
+14	7	Jack Doohan	Alpine	57	+57.806s	0
+15	14	Fernando Alonso	Aston Martin	57	+60.340s	0
+16	30	Liam Lawson	Racing Bulls	57	+64.435s	0
+17	18	Lance Stroll	Aston Martin	57	+65.489s	0
+18	5	Gabriel Bortoleto	Kick Sauber	57	+66.872s	0
+NC	55	Carlos Sainz	Williams	45	DNF	0
+DQ	27	Nico Hulkenberg	Kick Sauber		DSQ	0
+
+Note - Lawson received a five-second time penalty for causing a collision and a 10-second time penalty for causing a collision. Doohan received a five-second time penalty for track limit infringements. Hulkenberg disqualified for a technical infringement.
+
+******************************************************************************************************************************************
+
+🏁 SAUDI GP 2025 – PREDICTED FINISHING ORDER (v1.75)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  AvgRacePacePct  FinalScore
+0               1    VER  Red Bull Racing          1      0.083333        0.083333    0.122024
+1               2    LEC          Ferrari          4      0.250000        0.166667    0.263095
+2               3    TSU  Red Bull Racing          7      0.166667        0.916667    0.279167
+3               4    PIA          McLaren          2      0.416667        0.333333    0.369048
+4               5    NOR          McLaren          9      0.333333        0.250000    0.389881
+5               6    RUS         Mercedes          3      0.583333        0.500000    0.495238
+6               7    ALO     Aston Martin         11      0.500000        0.583333    0.558929
+7               8    HAM          Ferrari          6      0.666667        0.416667    0.561310
+8               9    STR     Aston Martin         14      0.750000        1.000000    0.750000
+9              10    ALB         Williams         10      0.833333        0.750000    0.782738
+10             11    OCO     Haas F1 Team         13      0.916667        0.833333    0.907143
+11             12    HUL      Kick Sauber         12      1.000000        0.666667    0.939286
+
+ACTUAL RESULT OF SAUDI ARABIA GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	81	Oscar Piastri	McLaren	50	1:21:06.758	25
+2	1	Max Verstappen	Red Bull Racing	50	+2.843s	18
+3	16	Charles Leclerc	Ferrari	50	+8.104s	15
+4	4	Lando Norris	McLaren	50	+9.196s	12
+5	63	George Russell	Mercedes	50	+27.236s	10
+6	12	Kimi Antonelli	Mercedes	50	+34.688s	8
+7	44	Lewis Hamilton	Ferrari	50	+39.073s	6
+8	55	Carlos Sainz	Williams	50	+64.630s	4
+9	23	Alexander Albon	Williams	50	+66.515s	2
+10	6	Isack Hadjar	Racing Bulls	50	+67.091s	1
+11	14	Fernando Alonso	Aston Martin	50	+75.917s	0
+12	30	Liam Lawson	Racing Bulls	50	+78.451s	0
+13	87	Oliver Bearman	Haas F1 Team	50	+79.194s	0
+14	31	Esteban Ocon	Haas F1 Team	50	+99.723s	0
+15	27	Nico Hulkenberg	Kick Sauber	49	+1 lap	0
+16	18	Lance Stroll	Aston Martin	49	+1 lap	0
+17	7	Jack Doohan	Alpine	49	+1 lap	0
+18	5	Gabriel Bortoleto	Kick Sauber	49	+1 lap	0
+NC	22	Yuki Tsunoda	Red Bull Racing	1	DNF	0
+NC	10	Pierre Gasly	Alpine	0	DNF	0
+
+Note - Lawson received a 10-second time penalty for leaving the track and gaining an advantage.
+
+******************************************************************************************************************************************
+
+🏁 MIAMI GP 2025 – PREDICTED FINISHING ORDER (v1.6)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  Reliability  FinalScore
+0               1    NOR          McLaren          2      0.071429       1.0000    0.082143
+1               2    VER  Red Bull Racing          1      0.214286       0.9583    0.145541
+2               3    PIA          McLaren          3      0.428571       1.0000    0.300000
+3               4    HAM          Ferrari         10      0.142857       0.9167    0.305352
+4               5    LEC          Ferrari          7      0.357143       0.9583    0.352684
+5               6    RUS         Mercedes          4      0.500000       0.9167    0.373209
+6               7    TSU  Red Bull Racing          9      0.285714       0.8333    0.375005
+7               8    SAI         Williams          5      0.714286       0.8750    0.518750
+8               9    OCO     Haas F1 Team          8      0.785714       0.9167    0.616066
+9              10    ALO     Aston Martin         12      0.642857       0.9583    0.616969
+10             11    STR     Aston Martin         13      0.571429       0.8333    0.617862
+11             12    ALB         Williams          6      0.857143       0.7083    0.643755
+12             13    HUL      Kick Sauber         11      1.000000       0.8750    0.804464
+13             14    GAS           Alpine         14      0.928571       0.8333    0.835719
+
+
+
+ACTUAL RESULT OF MIAMI GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	81	Oscar Piastri	McLaren	57	1:28:51.587	25
+2	4	Lando Norris	McLaren	57	+4.630s	18
+3	63	George Russell	Mercedes	57	+37.644s	15
+4	1	Max Verstappen	Red Bull Racing	57	+39.956s	12
+5	23	Alexander Albon	Williams	57	+48.067s	10
+6	12	Kimi Antonelli	Mercedes	57	+55.502s	8
+7	16	Charles Leclerc	Ferrari	57	+57.036s	6
+8	44	Lewis Hamilton	Ferrari	57	+60.186s	4
+9	55	Carlos Sainz	Williams	57	+60.577s	2
+10	22	Yuki Tsunoda	Red Bull Racing	57	+74.434s	1
+11	6	Isack Hadjar	Racing Bulls	57	+74.602s	0
+12	31	Esteban Ocon	Haas F1 Team	57	+82.006s	0
+13	10	Pierre Gasly	Alpine	57	+90.445s	0
+14	27	Nico Hulkenberg	Kick Sauber	56	+1 lap	0
+15	14	Fernando Alonso	Aston Martin	56	+1 lap	0
+16	18	Lance Stroll	Aston Martin	56	+1 lap	0
+NC	30	Liam Lawson	Racing Bulls	36	DNF	0
+NC	5	Gabriel Bortoleto	Kick Sauber	30	DNF	0
+NC	87	Oliver Bearman	Haas F1 Team	27	DNF	0
+NC	7	Jack Doohan	Alpine	0	DNF	0
+
+Note - Tsunoda received a five-second time penalty for speeding in the pit lane.
+
+
+
+****************************************************************************************************************************************
+
+
+🏁 EMILIA-ROMAGNA GP 2025 – PREDICTED FINISHING ORDER (Prediction-6)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  Reliability  FinalScore
+0               1    NOR          McLaren          4      0.071429       1.0000    0.150000
+1               2    VER  Red Bull Racing          2      0.214286       0.9583    0.168456
+2               3    RUS         Mercedes          3      0.285714       0.9167    0.236901
+3               4    PIA          McLaren          1      0.428571       1.0000    0.242857
+4               5    LEC          Ferrari         10      0.142857       0.9583    0.361313
+5               6    HAM          Ferrari         11      0.357143       0.9167    0.501187
+6               7    ALB         Williams          7      0.571429       0.7083    0.514884
+7               8    ALO     Aston Martin          5      0.785714       0.9583    0.539884
+8               9    SAI         Williams          6      0.714286       0.8750    0.541071
+9              10    STR     Aston Martin          8      0.642857       0.8333    0.566670
+10             11    TSU  Red Bull Racing         14      0.500000       0.8333    0.666670
+11             12    GAS           Alpine          9      0.857143       0.8333    0.702384
+12             13    HUL      Kick Sauber         12      0.928571       0.8750    0.819643
+13             14    OCO     Haas F1 Team         13      1.000000       0.9167    0.879759
+
+
+ACTUAL RESULT OF EMILIA ROMAGNA GP
+
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	63	1:31:33.199	25
+2	4	Lando Norris	McLaren	63	+6.109s	18
+3	81	Oscar Piastri	McLaren	63	+12.956s	15
+4	44	Lewis Hamilton	Ferrari	63	+14.356s	12
+5	23	Alexander Albon	Williams	63	+17.945s	10
+6	16	Charles Leclerc	Ferrari	63	+20.774s	8
+7	63	George Russell	Mercedes	63	+22.034s	6
+8	55	Carlos Sainz	Williams	63	+22.898s	4
+9	6	Isack Hadjar	Racing Bulls	63	+23.586s	2
+10	22	Yuki Tsunoda	Red Bull Racing	63	+26.446s	1
+11	14	Fernando Alonso	Aston Martin	63	+27.250s	0
+12	27	Nico Hulkenberg	Kick Sauber	63	+30.296s	0
+13	10	Pierre Gasly	Alpine	63	+31.424s	0
+14	30	Liam Lawson	Racing Bulls	63	+32.511s	0
+15	18	Lance Stroll	Aston Martin	63	+32.993s	0
+16	43	Franco Colapinto	Alpine	63	+33.411s	0
+17	87	Oliver Bearman	Haas F1 Team	63	+33.808s	0
+18	5	Gabriel Bortoleto	Kick Sauber	63	+38.572s	0
+NC	12	Kimi Antonelli	Mercedes	44	DNF	0
+NC	31	Esteban Ocon	Haas F1 Team	27	DNF	0
+
+
+******************************************************************************************************************************************
+🏁 MONACO GP 2025 – PREDICTED FINISHING ORDER (Prediction-7Q)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  FinalScore
+0               1    NOR          McLaren          1      0.428571    0.167864
+1               2    VER  Red Bull Racing          4      0.071429    0.191365
+2               3    LEC          Ferrari          2      0.357143    0.205657
+3               4    PIA          McLaren          3      0.500000    0.249997
+4               5    HAM          Ferrari          6      0.142857    0.322019
+5               6    ALO     Aston Martin          5      0.928571    0.509226
+6               7    OCO     Haas F1 Team          7      0.607143    0.541666
+7               8    RUS         Mercedes         12      0.214286    0.557740
+8               9    TSU  Red Bull Racing         10      0.285714    0.558331
+9              10    SAI         Williams          9      0.607143    0.568757
+10             11    ALB         Williams          8      0.785714    0.571724
+11             12    HUL      Kick Sauber         11      0.857143    0.745529
+12             13    STR     Aston Martin         14      0.714286    0.858331
+13             14    GAS           Alpine         13      1.000000    0.879764
+
+
+ACTUALL RESULT OF MONACO GP
+1	4	Lando Norris	McLaren	78	1:40:33.843	25
+2	16	Charles Leclerc	Ferrari	78	+3.131s	18
+3	81	Oscar Piastri	McLaren	78	+3.658s	15
+4	1	Max Verstappen	Red Bull Racing	78	+20.572s	12
+5	44	Lewis Hamilton	Ferrari	78	+51.387s	10
+6	6	Isack Hadjar	Racing Bulls	77	+1 lap	8
+7	31	Esteban Ocon	Haas F1 Team	77	+1 lap	6
+8	30	Liam Lawson	Racing Bulls	77	+1 lap	4
+9	23	Alexander Albon	Williams	76	+2 laps	2
+10	55	Carlos Sainz	Williams	76	+2 laps	1
+11	63	George Russell	Mercedes	76	+2 laps	0
+12	87	Oliver Bearman	Haas F1 Team	76	+2 laps	0
+13	43	Franco Colapinto	Alpine	76	+2 laps	0
+14	5	Gabriel Bortoleto	Kick Sauber	76	+2 laps	0
+15	18	Lance Stroll	Aston Martin	76	+2 laps	0
+16	27	Nico Hulkenberg	Kick Sauber	76	+2 laps	0
+17	22	Yuki Tsunoda	Red Bull Racing	76	+2 laps	0
+18	12	Kimi Antonelli	Mercedes	75	+3 laps	0
+NC	14	Fernando Alonso	Aston Martin	36	DNF	0
+NC	10	Pierre Gasly	Alpine	7	DNF	0
+
+
+******************************************************************************************************************************************
+
+🏁 SPANISH GP 2025 – PREDICTED FINISHING ORDER (Prediction-9)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  Reliability  RecentForm  FinalScore
+0               1    NOR          McLaren          2      0.071429       1.0000      0.0476    0.085711
+1               2    PIA          McLaren          1      0.285714       1.0000      0.0952    0.153566
+2               3    VER  Red Bull Racing          3      0.142857       0.9583      0.1429    0.157748
+3               4    LEC          Ferrari          6      0.214286       0.9583      0.1905    0.268459
+4               5    HAM          Ferrari          5      0.357143       0.9167      0.2381    0.311902
+5               6    RUS         Mercedes          4      0.428571       0.9167      0.3333    0.329754
+6               7    GAS           Alpine          7      0.571429       0.8333      0.8333    0.545236
+7               8    ALO     Aston Martin          8      0.714286       0.9583      0.7619    0.604169
+8               9    TSU  Red Bull Racing         14      0.500000       0.8333      0.4762    0.638100
+9              10    OCO     Haas F1 Team         12      0.642857       0.9167      0.5476    0.647613
+10             11    ALB         Williams          9      0.928571       0.7083      0.2857    0.668454
+11             12    HUL      Kick Sauber         11      0.785714       0.8750      0.6190    0.694636
+12             13    STR     Aston Martin         10      0.857143       0.8333      0.8333    0.734522
+13             14    SAI         Williams         13      1.000000       0.8750      0.4286    0.801790
+
+
+ACTUAL RESULT OF SPAINISH GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	81	Oscar Piastri	McLaren	66	1:32:57.375	25
+2	4	Lando Norris	McLaren	66	+2.471s	18
+3	16	Charles Leclerc	Ferrari	66	+10.455s	15
+4	63	George Russell	Mercedes	66	+11.359s	12
+5	27	Nico Hulkenberg	Kick Sauber	66	+13.648s	10
+6	44	Lewis Hamilton	Ferrari	66	+15.508s	8
+7	6	Isack Hadjar	Racing Bulls	66	+16.022s	6
+8	10	Pierre Gasly	Alpine	66	+17.882s	4
+9	14	Fernando Alonso	Aston Martin	66	+21.564s	2
+10	1	Max Verstappen	Red Bull Racing	66	+21.826s	1
+11	30	Liam Lawson	Racing Bulls	66	+25.532s	0
+12	5	Gabriel Bortoleto	Kick Sauber	66	+25.996s	0
+13	22	Yuki Tsunoda	Red Bull Racing	66	+28.822s	0
+14	55	Carlos Sainz	Williams	66	+29.309s	0
+15	43	Franco Colapinto	Alpine	66	+31.381s	0
+16	31	Esteban Ocon	Haas F1 Team	66	+32.197s	0
+17	87	Oliver Bearman	Haas F1 Team	66	+37.065s	0
+NC	12	Kimi Antonelli	Mercedes	53	DNF	0
+NC	23	Alexander Albon	Williams	27	DNF	0
+
+Note - Bearman received a 10-second time penalty for leaving the track and gaining an advantage. Verstappen received a 10-second time penalty for causing a collision.
+
+*****************************************************************************************************************************************
+
+🏁 CANADIAN GP 2025 – PREDICTED FINISHING ORDER (Prediction-10)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  FinalScore
+0               1    RUS         Mercedes          1      0.076923    0.245643
+1               2    VER  Red Bull Racing          2      0.153846    0.249261
+2               3    PIA          McLaren          3      0.307692    0.346538
+3               4    NOR          McLaren          6      0.230769    0.360769
+4               5    HAM          Ferrari          4      0.615385    0.429873
+5               6    ALO     Aston Martin          5      0.384615    0.459838
+6               7    OCO     Haas F1 Team         10      0.692308    0.624681
+7               8    STR     Aston Martin         12      0.538462    0.677819
+8               9    HUL      Kick Sauber          9      1.000000    0.697596
+9              10    ALB         Williams          8      0.846154    0.731569
+10             11    TSU  Red Bull Racing         13      0.461538    0.731665
+11             12    SAI         Williams         11      0.769231    0.754904
+12             13    GAS           Alpine         14      0.923077    0.813588
+
+ACTUAL RESULT OF CANADA GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	63	George Russell	Mercedes	70	1:31:52.688	25
+2	1	Max Verstappen	Red Bull Racing	70	+0.228s	18
+3	12	Kimi Antonelli	Mercedes	70	+1.014s	15
+4	81	Oscar Piastri	McLaren	70	+2.109s	12
+5	16	Charles Leclerc	Ferrari	70	+3.442s	10
+6	44	Lewis Hamilton	Ferrari	70	+10.713s	8
+7	14	Fernando Alonso	Aston Martin	70	+10.972s	6
+8	27	Nico Hulkenberg	Kick Sauber	70	+15.364s	4
+9	31	Esteban Ocon	Haas F1 Team	69	+1 lap	2
+10	55	Carlos Sainz	Williams	69	+1 lap	1
+11	87	Oliver Bearman	Haas F1 Team	69	+1 lap	0
+12	22	Yuki Tsunoda	Red Bull Racing	69	+1 lap	0
+13	43	Franco Colapinto	Alpine	69	+1 lap	0
+14	5	Gabriel Bortoleto	Kick Sauber	69	+1 lap	0
+15	10	Pierre Gasly	Alpine	69	+1 lap	0
+16	6	Isack Hadjar	Racing Bulls	69	+1 lap	0
+17	18	Lance Stroll	Aston Martin	69	+1 lap	0
+18	4	Lando Norris	McLaren	66	DNF	0
+NC	30	Liam Lawson	Racing Bulls	53	DNF	0
+NC	23	Alexander Albon	Williams	46	DNF	0
+
+Note - Norris received a five-second time penalty for causing a collision.
+
+*****************************************************************************************************************************************
+
+ AUSTRIAN GP 2025 – PREDICTED FINISHING ORDER (Prediction-11)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  FinalScore
+0               1    NOR          McLaren          1      0.214286    0.234286
+1               2    LEC          Ferrari          2      0.357143    0.275116
+2               3    VER  Red Bull Racing          6      0.071429    0.307794
+3               4    RUS         Mercedes          5      0.142857    0.350063
+4               5    HAM          Ferrari          4      0.285714    0.364884
+5               6    PIA          McLaren          3      0.428571    0.403929
+6               7    ALO     Aston Martin          8      0.785714    0.635473
+7               8    GAS           Alpine          7      0.571429    0.639759
+8               9    OCO     Haas F1 Team         11      0.642857    0.655599
+9              10    TSU  Red Bull Racing         12      0.500000    0.696544
+10             11    ALB         Williams          9      0.857143    0.749223
+11             12    STR     Aston Martin         10      0.714286    0.779580
+12             13    SAI         Williams         13      0.928571    0.816071
+13             14    HUL      Kick Sauber         14      1.000000    0.868750
+
+
+ACTUAL RESULT OF AUSTRIA GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	4	Lando Norris	McLaren	70	1:23:47.693	25
+2	81	Oscar Piastri	McLaren	70	+2.695s	18
+3	16	Charles Leclerc	Ferrari	70	+19.820s	15
+4	44	Lewis Hamilton	Ferrari	70	+29.020s	12
+5	63	George Russell	Mercedes	70	+62.396s	10
+6	30	Liam Lawson	Racing Bulls	70	+67.754s	8
+7	14	Fernando Alonso	Aston Martin	69	+1 lap	6
+8	5	Gabriel Bortoleto	Kick Sauber	69	+1 lap	4
+9	27	Nico Hulkenberg	Kick Sauber	69	+1 lap	2
+10	31	Esteban Ocon	Haas F1 Team	69	+1 lap	1
+11	87	Oliver Bearman	Haas F1 Team	69	+1 lap	0
+12	6	Isack Hadjar	Racing Bulls	69	+1 lap	0
+13	10	Pierre Gasly	Alpine	69	+1 lap	0
+14	18	Lance Stroll	Aston Martin	69	+1 lap	0
+15	43	Franco Colapinto	Alpine	69	+1 lap	0
+16	22	Yuki Tsunoda	Red Bull Racing	68	+2 laps	0
+NC	23	Alexander Albon	Williams	15	DNF	0
+NC	1	Max Verstappen	Red Bull Racing	0	DNF	0
+NC	12	Kimi Antonelli	Mercedes	0	DNF	0
+NC	55	Carlos Sainz	Williams	0	DNS	0
+
+Note - Colapinto received a five-second time penalty for forcing another driver off track.
+
+
+******************************************************************************************************************************************
+
+🏁 SILVERSTONE GP 2025 – PREDICTED FINISHING ORDER (Prediction-12)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  AvgRacePacePct  Reliability  FinalScore
+0               1    RUS         Mercedes          4      0.076923        0.230769       0.9167    0.327900
+1               2    PIA          McLaren          2      0.153846        0.307692       1.0000    0.353049
+2               3    VER  Red Bull Racing          1      0.230769        0.384615       0.9583    0.385012
+3               4    NOR          McLaren          3      0.307692        0.153846       1.0000    0.388324
+4               5    HAM          Ferrari          5      0.384615        0.076923       0.9167    0.431252
+5               6    LEC          Ferrari          6      0.461538        0.538462       0.9583    0.527731
+6               7    SAI         Williams          9      0.538462        0.461538       0.8750    0.653242
+7               8    ALO     Aston Martin          7      0.692308        0.769231       0.9583    0.684160
+8               9    STR     Aston Martin         13      0.615385        0.615385       0.8333    0.761962
+9              10    TSU  Red Bull Racing         10      0.769231        0.846154       0.8333    0.786330
+10             11    ALB         Williams         11      0.846154        0.923077       0.7083    0.788913
+11             12    HUL      Kick Sauber         14      1.000000        0.692308       0.8750    0.855385
+12             13    OCO     Haas F1 Team         12      0.923077        1.000000       0.9167    0.884041
+
+
+ACTUAL RESULT OF BRITISH GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	4	Lando Norris	McLaren	52	1:37:15.735	25
+2	81	Oscar Piastri	McLaren	52	+6.812s	18
+3	27	Nico Hulkenberg	Kick Sauber	52	+34.742s	15
+4	44	Lewis Hamilton	Ferrari	52	+39.812s	12
+5	1	Max Verstappen	Red Bull Racing	52	+56.781s	10
+6	10	Pierre Gasly	Alpine	52	+59.857s	8
+7	18	Lance Stroll	Aston Martin	52	+60.603s	6
+8	23	Alexander Albon	Williams	52	+64.135s	4
+9	14	Fernando Alonso	Aston Martin	52	+65.858s	2
+10	63	George Russell	Mercedes	52	+70.674s	1
+11	87	Oliver Bearman	Haas F1 Team	52	+72.095s	0
+12	55	Carlos Sainz	Williams	52	+76.592s	0
+13	31	Esteban Ocon	Haas F1 Team	52	+77.301s	0
+14	16	Charles Leclerc	Ferrari	52	+84.477s	0
+15	22	Yuki Tsunoda	Red Bull Racing	51	+1 lap	0
+NC	12	Kimi Antonelli	Mercedes	23	DNF	0
+NC	6	Isack Hadjar	Racing Bulls	17	DNF	0
+NC	5	Gabriel Bortoleto	Kick Sauber	3	DNF	0
+NC	30	Liam Lawson	Racing Bulls	0	DNF	0
+NC	43	Franco Colapinto	Alpine	0	DNS	0
+
+
+***************************************************************************************************************************************
+
+🏁 BELGIAN GP 2025 – PREDICTED FINISHING ORDER (Prediction-13)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    PIA          McLaren          2    0.150000
+1               2    NOR          McLaren          1    0.246429
+2               3    LEC          Ferrari          3    0.247027
+3               4    VER  Red Bull Racing          4    0.311313
+4               5    RUS         Mercedes          6    0.358330
+5               6    HAM          Ferrari         13    0.408330
+6               7    TSU  Red Bull Racing          7    0.466670
+7               8    ALB         Williams          5    0.507741
+8               9    SAI         Williams         12    0.612500
+9              10    GAS           Alpine          9    0.691670
+10             11    OCO     Haas F1 Team          8    0.701187
+11             12    HUL      Kick Sauber         10    0.712500
+12             13    STR     Aston Martin         11    0.723813
+13             14    ALO     Aston Martin         14    0.754170
+
+
+ACTUAL RESULT OF BELGIUM GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	81	Oscar Piastri	McLaren	44	1:25:22.601	25
+2	4	Lando Norris	McLaren	44	+3.415s	18
+3	16	Charles Leclerc	Ferrari	44	+20.185s	15
+4	1	Max Verstappen	Red Bull Racing	44	+21.731s	12
+5	63	George Russell	Mercedes	44	+34.863s	10
+6	23	Alexander Albon	Williams	44	+39.926s	8
+7	44	Lewis Hamilton	Ferrari	44	+40.679s	6
+8	30	Liam Lawson	Racing Bulls	44	+52.033s	4
+9	5	Gabriel Bortoleto	Kick Sauber	44	+56.434s	2
+10	10	Pierre Gasly	Alpine	44	+72.714s	1
+11	87	Oliver Bearman	Haas F1 Team	44	+73.145s	0
+12	27	Nico Hulkenberg	Kick Sauber	44	+73.628s	0
+13	22	Yuki Tsunoda	Red Bull Racing	44	+75.395s	0
+14	18	Lance Stroll	Aston Martin	44	+79.831s	0
+15	31	Esteban Ocon	Haas F1 Team	44	+86.063s	0
+16	12	Kimi Antonelli	Mercedes	44	+86.721s	0
+17	14	Fernando Alonso	Aston Martin	44	+87.924s	0
+18	55	Carlos Sainz	Williams	44	+92.024s	0
+19	43	Franco Colapinto	Alpine	44	+95.250s	0
+20	6	Isack Hadjar	Racing Bulls	43	+1 lap	0
+
+
+***************************************************************************************************************************************
+
+
+🏁 HUNGARIAN GP 2025 – PREDICTED FINISHING ORDER (Prediction-13)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  RecentForm  Reliability  FinalScore
+0               1    NOR          McLaren          3      0.071429       0.050       1.0000    0.108929
+1               2    PIA          McLaren          2      0.142857       0.100       1.0000    0.117857
+2               3    LEC          Ferrari          1      0.285714       0.225       0.9583    0.171134
+3               4    RUS         Mercedes          4      0.214286       0.225       0.9167    0.228866
+4               5    VER  Red Bull Racing          7      0.357143       0.350       0.9583    0.373813
+5               6    HAM          Ferrari          8      0.428571       0.150       0.9167    0.374401
+6               7    ALO     Aston Martin          5      0.642857       0.550       0.9583    0.459527
+7               8    STR     Aston Martin          6      0.571429       0.675       0.8333    0.506849
+8               9    GAS           Alpine         10      0.928571       0.400       0.8333    0.645241
+9              10    OCO     Haas F1 Team         11      0.714286       0.750       0.9167    0.685116
+10             11    HUL      Kick Sauber         12      1.000000       0.300       0.8750    0.687500
+11             12    SAI         Williams          9      0.785714       0.900       0.8750    0.698214
+12             13    TSU  Red Bull Racing         14      0.500000       0.800       0.8333    0.716670
+13             14    ALB         Williams         13      0.857143       0.450       0.7083    0.723813
+
+
+ACTUAL RESULT OF HUNGARY GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	4	Lando Norris	McLaren	70	1:35:21.231	25
+2	81	Oscar Piastri	McLaren	70	+0.698s	18
+3	63	George Russell	Mercedes	70	+21.916s	15
+4	16	Charles Leclerc	Ferrari	70	+42.560s	12
+5	14	Fernando Alonso	Aston Martin	70	+59.040s	10
+6	5	Gabriel Bortoleto	Kick Sauber	70	+66.169s	8
+7	18	Lance Stroll	Aston Martin	70	+68.174s	6
+8	30	Liam Lawson	Racing Bulls	70	+69.451s	4
+9	1	Max Verstappen	Red Bull Racing	70	+72.645s	2
+10	12	Kimi Antonelli	Mercedes	69	+1 lap	1
+11	6	Isack Hadjar	Racing Bulls	69	+1 lap	0
+12	44	Lewis Hamilton	Ferrari	69	+1 lap	0
+13	27	Nico Hulkenberg	Kick Sauber	69	+1 lap	0
+14	55	Carlos Sainz	Williams	69	+1 lap	0
+15	23	Alexander Albon	Williams	69	+1 lap	0
+16	31	Esteban Ocon	Haas F1 Team	69	+1 lap	0
+17	22	Yuki Tsunoda	Red Bull Racing	69	+1 lap	0
+18	43	Franco Colapinto	Alpine	69	+1 lap	0
+19	10	Pierre Gasly	Alpine	69	+1 lap	0
+NC	87	Oliver Bearman	Haas F1 Team	48	DNF	0
+
+Note - Gasly received a 10-second time penalty for causing a collision. Leclerc received a five-second time penalty for driving erratically.
+
+
+******************************************************************************************************************************************
+
+🏁 ZANDVOORT GP 2025 – PREDICTED FINISHING ORDER (Prediction-14)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  RecentForm  Reliability  FinalScore
+0               1    NOR          McLaren          2      0.071429       0.050       1.0000    0.088571
+1               2    PIA          McLaren          1      0.428571       0.100       1.0000    0.177143
+2               3    VER  Red Bull Racing          3      0.214286       0.175       0.9583    0.189170
+3               4    RUS         Mercedes          4      0.285714       0.175       0.9167    0.243330
+4               5    HAM          Ferrari          6      0.142857       0.300       0.9167    0.282616
+5               6    LEC          Ferrari          5      0.357143       0.250       0.9583    0.304170
+6               7    ALO     Aston Martin          8      0.714286       0.500       0.9583    0.547027
+7               8    SAI         Williams          7      0.714286       0.825       0.8750    0.591786
+8               9    GAS           Alpine         10      0.571429       0.625       0.8333    0.598813
+9              10    TSU  Red Bull Racing          9      0.500000       0.900       0.8333    0.603813
+10             11    ALB         Williams         11      0.714286       0.450       0.7083    0.647741
+11             12    HUL      Kick Sauber         12      1.000000       0.375       0.8750    0.730357
+12             13    STR     Aston Martin         14      0.857143       0.375       0.8333    0.748813
+13             14    OCO     Haas F1 Team         13      0.928571       0.825       0.9167    0.823330
+
+
+ACTUAL RESULT OF ZANDVOORT GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	81	Oscar Piastri	McLaren	72	1:38:29.849	25
+2	1	Max Verstappen	Red Bull Racing	72	+1.271s	18
+3	6	Isack Hadjar	Racing Bulls	72	+3.233s	15
+4	63	George Russell	Mercedes	72	+5.654s	12
+5	23	Alexander Albon	Williams	72	+6.327s	10
+6	87	Oliver Bearman	Haas F1 Team	72	+9.044s	8
+7	18	Lance Stroll	Aston Martin	72	+9.497s	6
+8	14	Fernando Alonso	Aston Martin	72	+11.709s	4
+9	22	Yuki Tsunoda	Red Bull Racing	72	+13.597s	2
+10	31	Esteban Ocon	Haas F1 Team	72	+14.063s	1
+11	43	Franco Colapinto	Alpine	72	+14.511s	0
+12	30	Liam Lawson	Racing Bulls	72	+17.063s	0
+13	55	Carlos Sainz	Williams	72	+17.376s	0
+14	27	Nico Hulkenberg	Kick Sauber	72	+19.725s	0
+15	5	Gabriel Bortoleto	Kick Sauber	72	+21.565s	0
+16	12	Kimi Antonelli	Mercedes	72	+22.029s	0
+17	10	Pierre Gasly	Alpine	72	+23.629s	0
+18	4	Lando Norris	McLaren	64	DNF	0
+NC	16	Charles Leclerc	Ferrari	52	DNF	0
+NC	44	Lewis Hamilton	Ferrari	22	DNF	0
+
+Note - Antonelli received a 10-second time penalty for causing a collision and a five-second time penalty for speeding in the pit lane.
+
+*****************************************************************************************************************************************
+
+🏁 MONZA GP 2025 – PREDICTED FINISHING ORDER (Prediction-15.1)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    PIA          McLaren          3    0.226429
+1               2    NOR          McLaren          2    0.234286
+2               3    VER  Red Bull Racing          1    0.250286
+3               4    LEC          Ferrari          4    0.355643
+4               5    RUS         Mercedes          5    0.405571
+5               6    HAM          Ferrari          8    0.529857
+6               7    ALO     Aston Martin          6    0.536357
+7               8    TSU  Red Bull Racing          7    0.653000
+8               9    SAI         Williams         10    0.697643
+9              10    ALB         Williams         11    0.707429
+10             11    HUL      Kick Sauber          9    0.754429
+11             12    STR     Aston Martin         13    0.763357
+12             13    OCO     Haas F1 Team         12    0.882714
+13             14    GAS           Alpine         14    0.928000
+
+ACTUAL RESULT OF MONZA GP 
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	53	1:13:24.325	25
+2	4	Lando Norris	McLaren	53	+19.207s	18
+3	81	Oscar Piastri	McLaren	53	+21.351s	15
+4	16	Charles Leclerc	Ferrari	53	+25.624s	12
+5	63	George Russell	Mercedes	53	+32.881s	10
+6	44	Lewis Hamilton	Ferrari	53	+37.449s	8
+7	23	Alexander Albon	Williams	53	+50.537s	6
+8	5	Gabriel Bortoleto	Kick Sauber	53	+58.484s	4
+9	12	Kimi Antonelli	Mercedes	53	+59.762s	2
+10	6	Isack Hadjar	Racing Bulls	53	+63.891s	1
+11	55	Carlos Sainz	Williams	53	+64.469s	0
+12	87	Oliver Bearman	Haas F1 Team	53	+79.288s	0
+13	22	Yuki Tsunoda	Red Bull Racing	53	+80.701s	0
+14	30	Liam Lawson	Racing Bulls	53	+82.351s	0
+15	31	Esteban Ocon	Haas F1 Team	52	+1 lap	0
+16	10	Pierre Gasly	Alpine	52	+1 lap	0
+17	43	Franco Colapinto	Alpine	52	+1 lap	0
+18	18	Lance Stroll	Aston Martin	52	+1 lap	0
+NC	14	Fernando Alonso	Aston Martin	24	DNF	0
+NC	27	Nico Hulkenberg	Kick Sauber	0	DNS	0
+
+Note - Bearman received a 10-second time penalty for causing a collision. Antonelli received a five-second time penalty for driving erratically.
+
+
+
+******************************************************************************************************************************************
+
+🏁 AZERBAIJAN GP 2025 – PREDICTED FINISHING ORDER (Prediction-16)
+
+    PredictedRank Driver             Team  QualiRank  RaceSkillPct  AvgRacePacePct  Reliability  DNFRisk  FinalScore
+0               1    PIA          McLaren          6      0.214286        0.071429       1.0000   0.0000    0.146429
+1               2    LEC          Ferrari          7      0.071429        0.142857       0.9583   0.0417    0.164595
+2               3    VER  Red Bull Racing          1      0.357143        0.357143       0.9583   0.0417    0.189595
+3               4    RUS         Mercedes          3      0.285714        0.285714       0.9167   0.0833    0.200584
+4               5    SAI         Williams          2      0.714286        0.214286       0.8750   0.1250    0.268750
+5               6    HAM          Ferrari          9      0.142857        0.428571       0.9167   0.0833    0.293441
+6               7    NOR          McLaren          5      0.428571        0.571429       1.0000   0.0000    0.300000
+7               8    ALO     Aston Martin          8      0.642857        0.642857       0.9583   0.0417    0.418166
+8               9    TSU  Red Bull Racing          4      0.500000        1.000000       0.8333   0.1667    0.465488
+9              10    HUL      Kick Sauber         11      1.000000        0.500000       0.8750   0.1250    0.525893
+10             11    STR     Aston Martin         10      0.785714        0.785714       0.8333   0.1667    0.554774
+11             12    ALB         Williams         13      0.571429        0.714286       0.7083   0.2917    0.580666
+12             13    GAS           Alpine         12      0.928571        0.857143       0.8333   0.1667    0.629774
+13             14    OCO     Haas F1 Team         14      0.857143        0.928571       0.9167   0.0833    0.632726
+
+
+ACTUAL RESULT OF AZERBAIJAN GP 
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	51	1:33:26.408	25
+2	63	George Russell	Mercedes	51	+14.609s	18
+3	55	Carlos Sainz	Williams	51	+19.199s	15
+4	12	Kimi Antonelli	Mercedes	51	+21.760s	12
+5	30	Liam Lawson	Racing Bulls	51	+33.290s	10
+6	22	Yuki Tsunoda	Red Bull Racing	51	+33.808s	8
+7	4	Lando Norris	McLaren	51	+34.227s	6
+8	44	Lewis Hamilton	Ferrari	51	+36.310s	4
+9	16	Charles Leclerc	Ferrari	51	+36.774s	2
+10	6	Isack Hadjar	Racing Bulls	51	+38.982s	1
+11	5	Gabriel Bortoleto	Kick Sauber	51	+67.606s	0
+12	87	Oliver Bearman	Haas F1 Team	51	+68.262s	0
+13	23	Alexander Albon	Williams	51	+72.870s	0
+14	31	Esteban Ocon	Haas F1 Team	51	+77.580s	0
+15	14	Fernando Alonso	Aston Martin	51	+78.707s	0
+16	27	Nico Hulkenberg	Kick Sauber	51	+80.237s	0
+17	18	Lance Stroll	Aston Martin	51	+96.392s	0
+18	10	Pierre Gasly	Alpine	50	+1 lap	0
+19	43	Franco Colapinto	Alpine	50	+1 lap	0
+NC	81	Oscar Piastri	McLaren	0	DNF	0
+
+Note - Piastri received a five-second time penalty for a false start. Albon received a 10-second time penalty for causing a collision.
+
+*****************************************************************************************************************************************
+
+🏁 SINGAPORE GP 2025 – PREDICTED FINISHING ORDER (Prediction-17)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    NOR          McLaren          4    0.097857
+1               2    VER  Red Bull Racing          2    0.113340
+2               3    PIA          McLaren          3    0.155000
+3               4    RUS         Mercedes          1    0.183803
+4               5    HAM          Ferrari          5    0.298089
+5               6    LEC          Ferrari          6    0.334769
+6               7    ALO     Aston Martin          7    0.368340
+7               8    SAI         Williams         12    0.485000
+8               9    TSU  Red Bull Racing          9    0.512626
+9              10    OCO     Haas F1 Team         11    0.533803
+10             11    HUL      Kick Sauber          8    0.547143
+11             12    STR     Aston Martin         10    0.676911
+12             13    ALB        Williams`         14    0.685483
+13             14    GAS           Alpine         13    0.691197
+
+
+ACTUAL RESULT OF SINGAPORE GP
+
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	63	George Russell	Mercedes	62	1:40:22.367	25
+2	1	Max Verstappen	Red Bull Racing	62	+5.430s	18
+3	4	Lando Norris	McLaren	62	+6.066s	15
+4	81	Oscar Piastri	McLaren	62	+8.146s	12
+5	12	Kimi Antonelli	Mercedes	62	+33.681s	10
+6	16	Charles Leclerc	Ferrari	62	+45.996s	8
+7	14	Fernando Alonso	Aston Martin	62	+80.667s	6
+8	44	Lewis Hamilton	Ferrari	62	+85.251s	4
+9	87	Oliver Bearman	Haas F1 Team	62	+93.527s	2
+10	55	Carlos Sainz	Williams	61	+1 lap	1
+11	6	Isack Hadjar	Racing Bulls	61	+1 lap	0
+12	22	Yuki Tsunoda	Red Bull Racing	61	+1 lap	0
+13	18	Lance Stroll	Aston Martin	61	+1 lap	0
+14	23	Alexander Albon	Williams	61	+1 lap	0
+15	30	Liam Lawson	Racing Bulls	61	+1 lap	0
+16	43	Franco Colapinto	Alpine	61	+1 lap	0
+17	5	Gabriel Bortoleto	Kick Sauber	61	+1 lap	0
+18	31	Esteban Ocon	Haas F1 Team	61	+1 lap	0
+19	10	Pierre Gasly	Alpine	61	+1 lap	0
+20	27	Nico Hulkenberg	Kick Sauber	61	+1 lap	0
+
+Note - Hamilton received a five-second time penalty for exceeding track limits.
+
+
+****************************************************************************************************************************************
+
+🏁 COTA (USA GP) 2025 – PREDICTED FINISHING ORDER (Prediction-18)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    VER  Red Bull Racing          1    0.128978
+1               2    LEC          Ferrari          2    0.137824
+2               3    NOR          McLaren          3    0.205192
+3               4    RUS         Mercedes          4    0.292561
+4               5    PIA          McLaren          6    0.333077
+5               6    SAI         Williams          7    0.347692
+6               7    TSU  Red Bull Racing          9    0.574458
+7               8    ALO     Aston Martin          8    0.608978
+8               9    GAS           Alpine         11    0.680324
+9              10    HUL      Kick Sauber         10    0.720192
+10             11    OCO     Haas F1 Team         12    0.751407
+11             12    ALB         Williams         13    0.832535
+12             13    STR     Aston Martin         14    0.832632	
+
+
+ACTUAL RESULT OF COTA GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	56	1:34:00.161	25
+2	4	Lando Norris	McLaren	56	+7.959s	18
+3	16	Charles Leclerc	Ferrari	56	+15.373s	15
+4	44	Lewis Hamilton	Ferrari	56	+28.536s	12
+5	81	Oscar Piastri	McLaren	56	+29.678s	10
+6	63	George Russell	Mercedes	56	+33.456s	8
+7	22	Yuki Tsunoda	Red Bull Racing	56	+52.714s	6
+8	27	Nico Hulkenberg	Kick Sauber	56	+57.249s	4
+9	87	Oliver Bearman	Haas F1 Team	56	+64.722s	2
+10	14	Fernando Alonso	Aston Martin	56	+70.001s	1
+11	30	Liam Lawson	Racing Bulls	56	+73.209s	0
+12	18	Lance Stroll	Aston Martin	56	+74.778s	0
+13	12	Kimi Antonelli	Mercedes	56	+75.746s	0
+14	23	Alexander Albon	Williams	56	+80.000s	0
+15	31	Esteban Ocon	Haas F1 Team	56	+83.043s	0
+16	6	Isack Hadjar	Racing Bulls	56	+92.807s	0
+17	43	Franco Colapinto	Alpine	55	+1 lap	0
+18	5	Gabriel Bortoleto	Kick Sauber	55	+1 lap	0
+19	10	Pierre Gasly	Alpine	55	+1 lap	0
+NC	55	Carlos Sainz	Williams	5	DNF	0
+
+
+
+******************************************************************************************************************************************
+
+
+🏁 MEXICO GP 2025 – PREDICTED FINISHING ORDER (Prediction-19)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    NOR          McLaren          1    0.107619
+1               2    HAM          Ferrari          3    0.197020
+2               3    LEC          Ferrari          2    0.200241
+3               4    VER  Red Bull Racing          5    0.287265
+4               5    RUS         Mercedes          4    0.376306
+5               6    PIA          McLaren          6    0.395714
+6               7    SAI         Williams          9    0.472738
+7               8    OCO     Haas F1 Team          8    0.661782
+8               9    HUL      Kick Sauber         10    0.742024
+9              10    ALO     Aston Martin         11    0.743813
+10             11    GAS           Alpine         13    0.764884
+11             12    STR     Aston Martin         14    0.812503
+
+
+
+ACTUAL RESULT OF MEXICO GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	4	Lando Norris	McLaren	71	1:37:58.574	25
+2	16	Charles Leclerc	Ferrari	71	+30.324s	18
+3	1	Max Verstappen	Red Bull Racing	71	+31.049s	15
+4	87	Oliver Bearman	Haas F1 Team	71	+40.955s	12
+5	81	Oscar Piastri	McLaren	71	+42.065s	10
+6	12	Kimi Antonelli	Mercedes	71	+47.837s	8
+7	63	George Russell	Mercedes	71	+50.287s	6
+8	44	Lewis Hamilton	Ferrari	71	+56.446s	4
+9	31	Esteban Ocon	Haas F1 Team	71	+75.464s	2
+10	5	Gabriel Bortoleto	Kick Sauber	71	+76.863s	1
+11	22	Yuki Tsunoda	Red Bull Racing	71	+79.048s	0
+12	23	Alexander Albon	Williams	70	+1 lap	0
+13	6	Isack Hadjar	Racing Bulls	70	+1 lap	0
+14	18	Lance Stroll	Aston Martin	70	+1 lap	0
+15	10	Pierre Gasly	Alpine	70	+1 lap	0
+16	43	Franco Colapinto	Alpine	70	+1 lap	0
+17	55	Carlos Sainz	Williams	67	DNF	0
+NC	14	Fernando Alonso	Aston Martin	34	DNF	0
+NC	27	Nico Hulkenberg	Kick Sauber	25	DNF	0
+NC	30	Liam Lawson	Racing Bulls	5	DNF	0
+
+
+******************************************************************************************************************************************
+
+🏁 BRAZIL GP 2025 – PREDICTED FINISHING ORDER (Prediction-20)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    NOR          McLaren          1    0.161250
+1               2    RUS         Mercedes          4    0.195651
+2               3    VER  Red Bull Racing         13    0.240420
+3               4    LEC          Ferrari          2    0.269527
+4               5    GAS           Alpine          5    0.359527
+5               6    PIA          McLaren          3    0.401607
+6               7    ALO     Aston Martin          7    0.418456
+7               8    HAM          Ferrari          9    0.581901
+8               9    STR     Aston Martin         10    0.604527
+9              10    TSU  Red Bull Racing         12    0.641313
+10             11    ALB         Williams          8    0.642563
+11             12    OCO     Haas F1 Team         14    0.652616
+12             13    HUL      Kick Sauber          6    0.761607
+13             14    SAI         Williams         11    0.829464
+
+ACTUAL RESULT OF BRAZIL GP
+romo José Carlos Pace, São Paulo
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	4	Lando Norris	McLaren	71	1:32:01.596	25
+2	12	Kimi Antonelli	Mercedes	71	+10.388s	18
+3	1	Max Verstappen	Red Bull Racing	71	+10.750s	15
+4	63	George Russell	Mercedes	71	+15.267s	12
+5	81	Oscar Piastri	McLaren	71	+15.749s	10
+6	87	Oliver Bearman	Haas F1 Team	71	+29.630s	8
+7	30	Liam Lawson	Racing Bulls	71	+52.642s	6
+8	6	Isack Hadjar	Racing Bulls	71	+52.873s	4
+9	27	Nico Hulkenberg	Kick Sauber	71	+53.324s	2
+10	10	Pierre Gasly	Alpine	71	+53.914s	1
+11	23	Alexander Albon	Williams	71	+54.184s	0
+12	31	Esteban Ocon	Haas F1 Team	71	+54.696s	0
+13	55	Carlos Sainz	Williams	71	+55.420s	0
+14	14	Fernando Alonso	Aston Martin	71	+55.766s	0
+15	43	Franco Colapinto	Alpine	71	+57.777s	0
+16	18	Lance Stroll	Aston Martin	71	+58.247s	0
+17	22	Yuki Tsunoda	Red Bull Racing	71	+69.176s	0
+NC	44	Lewis Hamilton	Ferrari	37	DNF	0
+NC	16	Charles Leclerc	Ferrari	5	DNF	0
+NC	5	Gabriel Bortoleto	Kick Sauber	0	DNF	0
+
+
+*****************************************************************************************************************************************
+
+🏁 LAS VEGAS GP 2025 – PREDICTED FINISHING ORDER (Prediction-21)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    RUS         Mercedes          4    0.203714
+1               2    VER  Red Bull Racing          2    0.216143
+2               3    LEC          Ferrari          7    0.244714
+3               4    NOR          McLaren          1    0.247857
+4               5    SAI         Williams          3    0.269857
+5               6    HAM          Ferrari         13    0.346571
+6               7    PIA          McLaren          5    0.376429
+7               8    ALO     Aston Martin          6    0.485429
+8               9    GAS           Alpine          8    0.608429
+9              10    TSU  Red Bull Racing         14    0.615571
+10             11    HUL      Kick Sauber          9    0.619857
+11             12    STR     Aston Martin         10    0.644143
+12             13    ALB         Williams         12    0.709000
+13             14    OCO     Haas F1 Team         11    0.732286
+
+ACTUAL RESULT OF LASVEGAS GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	50	1:21:08.429	25
+2	63	George Russell	Mercedes	50	+23.546s	18
+3	12	Kimi Antonelli	Mercedes	50	+30.488s	15
+4	16	Charles Leclerc	Ferrari	50	+30.678s	12
+5	55	Carlos Sainz	Williams	50	+34.924s	10
+6	6	Isack Hadjar	Racing Bulls	50	+45.257s	8
+7	27	Nico Hulkenberg	Kick Sauber	50	+51.134s	6
+8	44	Lewis Hamilton	Ferrari	50	+59.369s	4
+9	31	Esteban Ocon	Haas F1 Team	50	+60.635s	2
+10	87	Oliver Bearman	Haas F1 Team	50	+70.549s	1
+11	14	Fernando Alonso	Aston Martin	50	+85.308s	0
+12	22	Yuki Tsunoda	Red Bull Racing	50	+86.974s	0
+13	10	Pierre Gasly	Alpine	50	+91.702s	0
+14	30	Liam Lawson	Racing Bulls	49	+1 lap	0
+15	43	Franco Colapinto	Alpine	49	+1 lap	0
+NC	23	Alexander Albon	Williams	35	DNF	0
+NC	5	Gabriel Bortoleto	Kick Sauber	2	DNF	0
+NC	18	Lance Stroll	Aston Martin	0	DNF	0
+DQ	4	Lando Norris	McLaren		DSQ	0
+DQ	81	Oscar Piastri	McLaren		DSQ	0
+
+Note - Antonelli had five seconds added to his race time for a false start. Norris and Piastri disqualified for technical infringements.
+
+
+**************************************************************************************************************************************
+🏁 QATAR GP 2025 – PREDICTED FINISHING ORDER (Prediction-22)
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    VER  Red Bull Racing          3    0.220487
+1               2    NOR          McLaren          2    0.227436
+2               3    PIA          McLaren          1    0.366218
+3               4    LEC          Ferrari          8    0.409077
+4               5    RUS         Mercedes          4    0.464372
+5               6    SAI         Williams          5    0.631590
+6               7    GAS           Alpine          7    0.643192
+7               8    HAM          Ferrari         13    0.651167
+8               9    ALO     Aston Martin          6    0.690808
+9              10    TSU  Red Bull Racing         11    0.757647
+10             11    HUL      Kick Sauber          9    0.788962
+11             12    ALB         Williams         10    0.853179
+
+
+ACTUAL RESULT OF QATAR GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	57	1:24:38.241	25
+2	81	Oscar Piastri	McLaren	57	+7.995s	18
+3	55	Carlos Sainz	Williams	57	+22.665s	15
+4	4	Lando Norris	McLaren	57	+23.315s	12
+5	12	Kimi Antonelli	Mercedes	57	+28.317s	10
+6	63	George Russell	Mercedes	57	+48.599s	8
+7	14	Fernando Alonso	Aston Martin	57	+54.045s	6
+8	16	Charles Leclerc	Ferrari	57	+56.785s	4
+9	30	Liam Lawson	Racing Bulls	57	+60.073s	2
+10	22	Yuki Tsunoda	Red Bull Racing	57	+61.770s	1
+11	23	Alexander Albon	Williams	57	+66.931s	0
+12	44	Lewis Hamilton	Ferrari	57	+77.730s	0
+13	5	Gabriel Bortoleto	Kick Sauber	57	+84.812s	0
+14	43	Franco Colapinto	Alpine	56	+1 lap	0
+15	31	Esteban Ocon	Haas F1 Team	56	+1 lap	0
+16	10	Pierre Gasly	Alpine	56	+1 lap	0
+17	18	Lance Stroll	Aston Martin	55	DNF	0
+18	6	Isack Hadjar	Racing Bulls	55	DNF	0
+NC	87	Oliver Bearman	Haas F1 Team	41	DNF	0
+NC	27	Nico Hulkenberg	Kick Sauber	6	DNF	0
+
+
+**************************************************************************************************************************************
+
+    PredictedRank Driver             Team  QualiRank  FinalScore
+0               1    NOR          McLaren          2    0.112500
+1               2    VER  Red Bull Racing          1    0.223786
+2               3    LEC          Ferrari          5    0.269143
+3               4    PIA          McLaren          3    0.291429
+4               5    RUS         Mercedes          4    0.297929
+5               6    SAI         Williams          9    0.425286
+6               7    HAM          Ferrari         11    0.477036
+7               8    ALO     Aston Martin          6    0.500036
+8               9    OCO     Haas F1 Team          7    0.617393
+9              10    TSU  Red Bull Racing          8    0.660821
+10             11    HUL      Kick Sauber         13    0.753321
+11             12    GAS           Alpine         14    0.782250
+12             13    STR     Aston Martin         10    0.847786
+13             14    ALB         Williams         12    0.887536
+
+ACTUAL RESULT OF ABU DHABI GP
+Pos.	No.	Driver	Team	Laps	Time / Retired	Pts.
+1	1	Max Verstappen	Red Bull Racing	58	1:26:07.469	25
+2	81	Oscar Piastri	McLaren	58	+12.594s	18
+3	4	Lando Norris	McLaren	58	+16.572s	15
+4	16	Charles Leclerc	Ferrari	58	+23.279s	12
+5	63	George Russell	Mercedes	58	+48.563s	10
+6	14	Fernando Alonso	Aston Martin	58	+67.562s	8
+7	31	Esteban Ocon	Haas F1 Team	58	+69.876s	6
+8	44	Lewis Hamilton	Ferrari	58	+72.670s	4
+9	27	Nico Hulkenberg	Kick Sauber	58	+79.014s	2
+10	18	Lance Stroll	Aston Martin	58	+79.523s	1
+11	5	Gabriel Bortoleto	Kick Sauber	58	+81.043s	0
+12	87	Oliver Bearman	Haas F1 Team	58	+81.166s	0
+13	55	Carlos Sainz	Williams	58	+82.158s	0
+14	22	Yuki Tsunoda	Red Bull Racing	58	+83.794s	0
+15	12	Kimi Antonelli	Mercedes	58	+84.399s	0
+16	23	Alexander Albon	Williams	58	+90.327s	0
+17	6	Isack Hadjar	Racing Bulls	57	+1 lap	0
+18	30	Liam Lawson	Racing Bulls	57	+1 lap	0
+19	10	Pierre Gasly	Alpine	57	+1 lap	0
+20	43	Franco Colapinto	Alpine	57	+1 lap	0
+
+Note - Albon received a five-second time penalty for speeding in the pit lane. Gasly received a five-second time penalty for exceeding track limits. Stroll and Bearman received five-second time penalties for making more than one change of direction.

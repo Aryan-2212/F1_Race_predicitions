@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# FastF1 cache (very important)
+f1_cache/
+
+# System files
+.DS_Store
+Thumbs.db
